@@ -50,7 +50,8 @@ public class MyServelet extends HttpServlet {
 		
 		
 		//API Setup
-		String apiKey = "20e7cda7f7153c9a70999b79f5d065b9";
+
+		String apiKey = System.getenv("OPENWEATHER_API_KEY");
 		//Get the city from the input form
 		String getcity = request.getParameter("getcity");
 		System.out.println("City received: " + getcity);

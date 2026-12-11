@@ -38,6 +38,11 @@
             margin-bottom: 25px;
         }
 
+        h2 {
+            color: #656363;
+            margin-bottom: 15px;
+        }
+
         .city {
             font-size: 28px;
             font-weight: bold;
@@ -86,6 +91,7 @@
     <div class="weather-card">
 
         <h1>Weather Report</h1>
+          <h2>${city}</h2>
 
         <% if (request.getAttribute("error") != null) { %>
 
